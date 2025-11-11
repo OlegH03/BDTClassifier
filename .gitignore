@@ -1,0 +1,5 @@
+jupyterNotebookFiles/ 
+*.pyc 
+__pycache__/ 
+bdt.png 
+.env 
